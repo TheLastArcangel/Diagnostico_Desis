@@ -1,0 +1,68 @@
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+form {
+    
+    max-width: 700px; 
+    width: 90%;     
+    margin: 20px auto; 
+    border: 1px solid #ddd; 
+    padding: 16px; 
+    border-radius: 6px; 
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
+}
+
+h1 {
+    text-align: center;
+}
+
+input[type="text"], input[type="number"], select, textarea {
+    width: 100%; 
+    padding: 8px; 
+    margin-top: 6px; 
+    box-sizing: border-box; 
+    border: 1px solid #ccc; 
+    border-radius: 4px;
+}
+
+label { 
+    display: block; 
+    margin-top: 12px; 
+}
+
+.row { 
+    display: flex; 
+    gap: 12px; 
+    margin-bottom: 15px;
+}
+
+.row > div { 
+    flex: 1; 
+}
+
+.checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.button-container {
+    text-align: center;
+}
+
+button {
+    background-color: #1aab8a; 
+    width: 70%;
+    color: white; 
+    padding: 10px 20px; 
+    border: none; 
+    border-radius: 4px; 
+    cursor: pointer; 
+    margin-top: 16px; 
+    font-size: 16px;
+    
+}
+
+

@@ -1,0 +1,14 @@
+Versión de PHP: 
+    8.4.14
+
+Base de Datos:
+    Postgresql 18
+
+Instrucciones para utilizar el proyecto:
+
+1.- Crear la base de datos según query en el archivo "create_db.sql"
+2.- Crear las tablas para la base de datos según query en el archivo "create_tables.sql"
+3.- Insertar datos según query "insert_examples"
+4.- Modificar las variable "$user", "$host", "$password" y "$port" del archivo conexion.php según las credenciales propias.
+5.- Se utilizó el mismo server de PHP para crear la prueba, por lo que en linea de comando utilizar "php -S localhost:8000"
+6.- Finalmente ingresar a la dirección web "http://localhost:8000"
